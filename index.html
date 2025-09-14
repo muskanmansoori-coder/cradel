@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cradle</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+            width:100vw;
+            height:100vh;
+            background-color:black;
+            display:grid;
+            place-items:center;
+             }
+        html{
+           font-size: 10px;
+           /*1rem:10px*/
+        }
+        .cradle{
+            width:50rem;
+            height:50rem;
+            background-color:transparent;
+            border-radius:.5rem;
+            border-top:2rem solid rgb(171, 95, 242);
+            display:flex;
+            justify-content:center;
+            gap:4.35rem;
+        }
+        div{
+        width:.5rem;
+        height:20rem;
+        background-color:rgb(171, 95, 242);
+        position: relative;
+        }
+        .cradle div::before{
+content:"";
+width:5rem;
+aspect-ratio: 1;
+border-radius: 50%;
+background-color:rgb(171, 95, 242);
+position: absolute;
+bottom:-4rem;
+left:-2.2rem;
+        }
+        .cradle div:first-child{
+            animation:leftrotate 1s linear 0s infinite;
+            transform-origin:top left;
+        }
+        @keyframes leftrotate{
+            0%{
+rotate: 0deg;
+            }
+            50%{
+                rotate: 30deg;
+            }
+            75%{
+                rotate: 0deg;
+            }
+            100%{
+                rotate: 0deg;
+            }
+        }
+        .cradle div:last-child{
+            animation:rightrotate 1s linear 0s infinite;
+            transform-origin:top right;
+        }
+        @keyframes rightrotate{
+            0%{
+rotate: 0deg;
+            }
+            50%{
+                rotate: -30deg;
+            }
+            75%{
+                rotate: 0deg;
+            }
+            100%{
+                rotate: 0deg;
+            }
+        }
+           </style>
+</head>
+<body>
+   <div class="cradle">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+   </div> 
+</body>
+</html>
